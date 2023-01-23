@@ -10,7 +10,7 @@
 ![2023-01-23_15-32-33](https://user-images.githubusercontent.com/111353798/214010935-b2e91b82-e912-4538-9455-47d272db44fa.png)
 
 
-**The voxels are now made up of cube meshes**
+**The Voxel model is created which is made up of cube meshes**
 
 ![2023-01-23_15-37-38](https://user-images.githubusercontent.com/111353798/214010677-33d76e85-d6df-405f-aef5-f613bff69957.gif)
 
